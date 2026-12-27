@@ -2,8 +2,8 @@
   "versionName": "V1.0",
   "versionCode": 1,
   "apk": "fushi-android-v1.0.apk",
-  "size": 1982179,
-  "sha256": "7c7fcac2dbcdcb9ee2d93cf038d39eff8226500695c4bf5fc236abb26f3b1f2f",
+  "size": 1973987,
+  "sha256": "2e503513781acf52674a375add53f7991c0550015747de779fb837561aae805f",
   "notes": "首个安卓版本：\n- 将复试备考系统封装为安卓 App，内置网站页面资源\n- 支持登录、教材精读、章节思维导图、文献打卡排行、口语计时、模拟面试、AI 配置与数据备份\n- 支持把导出的备份/笔记保存到「下载」目录、选择文件导入、打开教材 PDF\n- 每次打开 App 自动检查更新",
   "publishedAt": "2026-12-27",
   "minSdk": 24
